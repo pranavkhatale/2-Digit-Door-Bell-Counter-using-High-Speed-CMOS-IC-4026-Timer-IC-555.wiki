@@ -30,9 +30,9 @@ Capacitors-
 Other Components-
 1) IC1, IC2 - IC 4026 [2 Units]
 2) IC3 - NE555 [1 Unit]
-3) IC Socket - 16 Pin [2 Units], 8 Pin [1 Unit]
+3) IC Sockets - 16 Pin [2 Units], 8 Pin [1 Unit]
 4) 7-Segment Displays: DIS1, DIS2 - LT 543 [2 Units]
-5) SW1 - Micro Switch (PUSH to ON) 
+5) Switches - Micro Switch (PUSH to ON) [1 Unit] & Push-button [1 Unit]
 6) Power Supply - 6V Battery & Battery Cap
 7) Preset - 1M Ω [1 Unit]
 8) PCB (1 Unit) can be designed using any PCB Designing Software as per the requirement.
