@@ -1,4 +1,4 @@
-#**_ Welcome to the 2-Digit-Door-Bell-Counter-using-High-Speed-CMOS-IC-4026-Timer-IC-555 wiki!_**
+**_ Welcome to the 2-Digit-Door-Bell-Counter-using-High-Speed-CMOS-IC-4026-Timer-IC-555 wiki!_**
 
 ## _This project can be used to count the total number of visitors who came while you are out of your tic home. As the visitor presses is the doorbell button the counter inside the circuit increments by one counting the total number of visitors._
 
