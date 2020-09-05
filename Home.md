@@ -16,25 +16,25 @@ The reset button is used for resetting the count value to "0" again.
 
 ### List of Components:
 Resistors- 
-1) R1, R5 - 220 Ω
-2) R2, R6 - 47k Ω
-3) R3, R4 - 56k Ω
-4) R7 - 100k Ω
+1) R1, R5 - 220 Ω (2 Units)
+2) R2, R6 - 47k Ω (2 Units)
+3) R3, R4 - 56k Ω (2 Units)
+4) R7 - 100k Ω  (1 Unit)
 
 Capacitors-
-1) C1 - 100kpF (104) poly
-2) C2 - 22/25 V
-3) C3 - 10 kpF (.01)
-4) C4 - .47/100 V poly
+1) C1 - 100kpF (104) poly [1 Unit]
+2) C2 - 22/25 V [1 Unit]
+3) C3 - 10 kpF (.01) [1 Unit]
+4) C4 - .47/100 V poly [1 Unit]
 
 Other Components-
-1) IC1, IC2 - IC 4026
-2) IC3 - NE555 (1 Unit)
-3) IC Socket - 16 Pin (2 Units), 8 Pin (1 Unit)
-4) DIS1, DIS2 - LT 543
+1) IC1, IC2 - IC 4026 [2 Units]
+2) IC3 - NE555 [1 Unit]
+3) IC Socket - 16 Pin [2 Units], 8 Pin [1 Unit]
+4) 7-Segment Displays: DIS1, DIS2 - LT 543 [2 Units]
 5) SW1 - Micro Switch (PUSH to ON) 
-6) Power Supply - 6V DC
-7) Preset - 1M Ω
+6) Power Supply - 6V Battery
+7) Preset - 1M Ω [1 Unit]
 8) PCB (1 Unit) can be designed using any PCB Designing Software as per the requirement.
 9) Soldering Iron & Soldering Wire
 10) Wire Cutter & Plastic insulation tape
