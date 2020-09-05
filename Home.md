@@ -16,10 +16,10 @@ The reset button is used for resetting the count value to "0" again.
 
 ### List of Components:
 Resistors- 
-1) R1, R5 - 220 Ω (2 Units)
-2) R2, R6 - 47k Ω (2 Units)
-3) R3, R4 - 56k Ω (2 Units)
-4) R7 - 100k Ω  (1 Unit)
+1) R1, R5 - 220 Ω [2 Units]
+2) R2, R6 - 47k Ω [2 Units]
+3) R3, R4 - 56k Ω [2 Units]
+4) R7 - 100k Ω  [1 Unit]
 
 Capacitors-
 1) C1 - 100kpF (104) poly [1 Unit]
