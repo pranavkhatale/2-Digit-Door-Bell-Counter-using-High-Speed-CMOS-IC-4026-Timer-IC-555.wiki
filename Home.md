@@ -17,8 +17,8 @@ The reset button is used for resetting the count value to "0" again.
 ### List of Components:
 Resistors- 
 1) R1, R5 - 220E 
-2)R2, R6 - 47K 
-3)R3, R4 - 56K
+2) R2, R6 - 47K 
+3) R3, R4 - 56K
 
 Capacitors-
 1) C1 - 100kpF (104) poly
@@ -26,8 +26,8 @@ Capacitors-
 
 Other Components-
 1) IC1, IC2 - IC 4026
-2) SOCKET - 16 Pin (2 Units)
+2) IC Socket - 16 Pin (2 Units)
 3) DIS1, DIS2 - LT 543
-4) SW1 - Micro Switch PUSH to ON 
-5) Power Supply -6V DC
-6) PCB (1 Unit) can be designed using KiCAD as per the requirement.
+4) SW1 - Micro Switch (PUSH to ON) 
+5) Power Supply - 6V DC
+6) PCB (1 Unit) can be designed using any PCB Designing Software as per the requirement.
