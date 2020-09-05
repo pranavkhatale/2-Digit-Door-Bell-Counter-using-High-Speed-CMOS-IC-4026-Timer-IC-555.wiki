@@ -12,10 +12,12 @@ One of the most versatile linear integrated circuits is the 555 timer. The 555 i
 
 ### Circuit Description:
 The below figure shows the connection diagram of the 4026 IC for the project. This is a standard circuit used for the connection in counting and displaying mode. 
+
 ![](https://github.com/pranavkhatale/2-Digit-Door-Bell-Counter-using-High-Speed-CMOS-IC-4026-Timer-IC-555/blob/master/Circuit%20Diagram.jpg?raw=true)
 
 As the pulse comes in the trigger input of the IC when the doorbell switch is pressed, the IC counts and increments its previous value by one, and simultaneously it directly displays the value.
 The reset button is used for resetting the count value to "0" again.
+
 ![](https://github.com/pranavkhatale/2-Digit-Door-Bell-Counter-using-High-Speed-CMOS-IC-4026-Timer-IC-555/blob/master/Components%20Required.jpg?raw=true)
 
 ### List of Components:
