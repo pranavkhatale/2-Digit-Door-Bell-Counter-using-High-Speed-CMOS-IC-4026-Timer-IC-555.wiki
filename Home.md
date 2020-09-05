@@ -19,9 +19,11 @@ Resistors-
 1) R1, R5 - 220E 
 2)R2, R6 - 47K 
 3)R3, R4 - 56K
+
 Capacitors-
 1) C1 - 100kpF (104) poly
 2) C2 - 22/25 V
+
 Other Components-
 1) IC1, IC2 - IC 4026
 2) SOCKET - 16 Pin (2 Units)
