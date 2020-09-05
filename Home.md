@@ -1,6 +1,6 @@
 # _Welcome to the "2-Digit-Door-Bell-Counter-using-High-Speed-CMOS-IC-4026-Timer-IC-555" wiki!_
 
-## _This project can be used to count the total number of visitors who came while you are out of your home. As the visitor presses the doorbell button the counter inside the circuit increments by "1" counting the total number of visitors._
+## _This project can be used to count the total number of visitors who came while you are out of your home. As the visitor presses the doorbell button the counter inside the circuit increments by "+1" counting the total number of visitors._
 
 ### IC 4026:
 The 4026 is a high-speed CMOS IC. It is a decade counter and 7-segment decoder. This is very useful for the applications of counting and displaying in real-time top the 7-segment in decimal value. 
