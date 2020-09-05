@@ -22,8 +22,8 @@ Resistors-
 4) R7 - 100k Ω  [1 Unit]
 
 Capacitors-
-1) C1 - 100kpF (104) poly [1 Unit]
-2) C2 - 22/25 V [1 Unit]
+1) C1 - 100nF (104) poly [1 Unit]
+2) C2 - 47/25 V [1 Unit]
 3) C3 - 10 kpF (.01) [1 Unit]
 4) C4 - .47/100 V poly [1 Unit]
 
