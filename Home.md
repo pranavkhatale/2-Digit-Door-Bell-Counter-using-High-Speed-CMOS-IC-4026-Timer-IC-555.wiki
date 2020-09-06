@@ -31,7 +31,6 @@ Capacitors-
 1) C1 - 100nF (104) poly [1 Unit]
 2) C2 - 47/25 V [1 Unit]
 3) C3 - 10 kpF (.01) [1 Unit]
-4) C4 - .47/100 V poly [1 Unit]
 
 Other Components-
 1) IC1, IC2 - IC 4026 [2 Units]
